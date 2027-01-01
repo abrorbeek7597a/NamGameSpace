@@ -19,3 +19,4 @@ jobs:
         with:
           name: nam-gamespace
           path: NamGameSpace/app/build/outputs/apk/debug/app-debug.apk
+#2
